@@ -111,7 +111,7 @@ def user_stats(df):
     # Display the number of users by gender
 
 
-    # Display earliest, most recent, and most common birth year
+    # Display birth year statistics
 
 
     print("\nThis took %s seconds." % (time.time() - start_time))
