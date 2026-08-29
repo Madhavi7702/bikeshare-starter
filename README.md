@@ -39,3 +39,7 @@ Make sure Python 3 and Pandas are installed before running the project.
 Install Pandas using:
 
 pip install pandas
+
+## Output
+
+Thes program displays statistics about bikeshare usage based on the selected city, month, and day.  
