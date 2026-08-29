@@ -16,3 +16,9 @@ Make sure the required bikeshare data files are available in the project folder.
 
 The project uses bikeshare data files for different cities. The data contains information about trips and user activity.
 The Python program processes the data and provides useful statistics based on the selected city, month, and day.
+
+## Features
+
+- Analyze bikeshare data
+- Select city, month, and day
+- Display useful statistics
