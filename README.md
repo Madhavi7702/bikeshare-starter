@@ -11,3 +11,8 @@ The project explores bikeshare data from different cities to understand user beh
 Run the Python from the command line and follow the prompts to select the city, month, and day for analysis.
 
 Make sure the required bikeshare data files are available in the project folder.
+
+## Data
+
+The project uses bikeshare data files for different cities. The data contains information about trips and user activity.
+The Python program processes the data and provides useful statistics based on the selected city, month, and day.
