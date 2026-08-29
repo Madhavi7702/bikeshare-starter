@@ -6,7 +6,7 @@ CITY_DATA = { 'chicago': 'chicago.csv',
               'new york city': 'new_york_city.csv',
               'washington': 'washington.csv' }
 
-def get_filters():
+def get_the_filters():
     """
     Asks user to specify a city, month, and day to analyze.
 
@@ -19,7 +19,7 @@ def get_filters():
     # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
 
 
-    # get user input for month (all, january, february, ... , june)
+    # get user input for month (all, january, february, march, ..., june)
 
 
     # get user input for day of week (all, monday, tuesday, ... sunday)
@@ -29,7 +29,7 @@ def get_filters():
     return city, month, day
 
 
-def load_data(city, month, day):
+def loads_data(city, month, day):
     """
     Loads data for the specified city and filters by month and day if applicable.
 
@@ -108,10 +108,10 @@ def user_stats(df):
     # Display counts of user types
 
 
-    # Display counts of gender
+    # Display the number of users by gender
 
 
-    # Display earliest, most recent, and most common year of birth
+    # Display birth year statistics
 
 
     print("\nThis took %s seconds." % (time.time() - start_time))
@@ -120,8 +120,8 @@ def user_stats(df):
 
 def main():
     while True:
-        city, month, day = get_filters()
-        df = load_data(city, month, day)
+        city, month, day = get_the_filters()
+        df = loads_data(city, month, day)
 
         time_stats(df)
         station_stats(df)
