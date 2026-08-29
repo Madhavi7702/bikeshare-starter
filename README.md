@@ -31,3 +31,11 @@ The Python program processes the data and provides useful statistics based on th
 # Usage
 
 Run the Python program and follow the prompts to analyze the bikeshare data.
+
+## Installation
+
+Make sure Python 3 and Pandas are installed before running the project.
+
+Install Pandas using:
+
+pip install pandas
