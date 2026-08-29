@@ -27,3 +27,7 @@ The Python program processes the data and provides useful statistics based on th
 
 - Python 3
 - Pandas
+
+# Usage
+
+Run the Python program and follow the prompts to analyze the bikeshare data.
