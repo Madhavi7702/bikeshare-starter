@@ -108,7 +108,7 @@ def user_stats(df):
     # Display counts of user types
 
 
-    # Display counts of gender
+    # Display the number of users by gender
 
 
     # Display earliest, most recent, and most common birth year
