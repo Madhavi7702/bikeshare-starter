@@ -22,3 +22,8 @@ The Python program processes the data and provides useful statistics based on th
 - Analyze bikeshare data
 - Select city, month, and day
 - Display useful statistics
+
+# Requirements
+
+- Python 3
+- Pandas
